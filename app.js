@@ -15,8 +15,7 @@ const symbolsCb = document.getElementById("symbols");
 
 // სიძლიერის ინდიკატორები
 const strengthText = document.getElementById("strength-text");
-const bars = document.querySelectorAll(".bar"); // querySelectorAll-ით ვიჭერთ ოთხივე ხაზს ერთად (როგორც მასივს)
-
+const bars = document.querySelectorAll(".bar"); 
 // გენერაციის ღილაკი
 const generateBtn = document.getElementById("generate-btn");
 
@@ -129,22 +128,22 @@ function updateStrength() {
 
   // 2. სიძლიერის შეფასების მარტივი ალგორითმი
   if (checkedCount === 1 || length < 6) {
-    // ძალიან სუსტი (1 წითელი ხაზი)
+   
     strengthLabel = "TOO WEAK";
     activeBars = 1;
     barColor = "var(--clr-strength-weak)";
   } else if (checkedCount === 2 || length < 8) {
-    // სუსტი (2 ნარინჯისფერი ხაზი)
+  
     strengthLabel = "WEAK";
     activeBars = 2;
     barColor = "var(--clr-strength-fair)";
   } else if (checkedCount === 3 || length < 11) {
-    // საშუალო (3 ყვითელი ხაზი)
+   
     strengthLabel = "MEDIUM";
     activeBars = 3;
     barColor = "var(--clr-strength-good)";
   } else {
-    // ძლიერი (4 მწვანე ხაზი)
+   
     strengthLabel = "STRONG";
     activeBars = 4;
     barColor = "var(--clr-strength-strong)";
